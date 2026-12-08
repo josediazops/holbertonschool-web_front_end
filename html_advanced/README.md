@@ -30,3 +30,4 @@ A hands-on introduction to building complete, semantic HTML5 pages. This project
 | File | Description |
 | --- | --- |
 | `0-index.html` | A blank HTML5 page with the required document structure. |
+| `1-index.html` | Adds the page's `<head>` metadata and `<body>` content within the HTML5 document structure. |
