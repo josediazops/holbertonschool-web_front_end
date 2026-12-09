@@ -33,3 +33,4 @@ A hands-on introduction to building complete, semantic HTML5 pages. This project
 | `1-index.html` | Adds the page's `<head>` metadata and `<body>` content within the HTML5 document structure. |
 | `2-index.html` | Adds document attributes, a favicon, and key metadata to the HTML5 structure. |
 | `3-index.html` | Adds a semantic `<header>`, `<main>`, and `<footer>` layout to the page body. |
+| `article.html` | Adds an article and an aside element to the main content area. |
